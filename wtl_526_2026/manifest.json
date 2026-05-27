@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "WLT__壁纸",
+  "version": "2.0",
+  "description": "哔哩哔哩看看我(■_■)  关注->嘉然想吃邪魔族幼虫",
+  "permissions": [
+    "tabs",
+    "activeTab",
+    "scripting"
+  ],
+  
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "icons": {
+  "128": "icon128.png"
+},
+  "action": {
+    "default_popup": "popup.html",
+     "default_icon": {
+    "128": "icon128.png"
+  }
+  }
+  
+}

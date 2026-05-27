@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <style>
+        body {
+            width: 220px;
+            padding: 15px;
+            background: #0c1015;
+            color: #fff;
+            font-family: 'Segoe UI', system-ui, sans-serif;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin: 0;
+        }
+        .title {
+            font-size: 14px;
+            font-weight: bold;
+            color: #F2A900;
+            text-align: center;
+            letter-spacing: 1px;
+            margin-bottom: 5px;
+        }
+        button {
+            border: none;
+            padding: 10px;
+            font-weight: bold;
+            font-size: 13px;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+        .btn-start { background: #F2A900; color: #000; }
+        .btn-start:hover { background: #ffb914; }
+        .btn-close { background: #ff4444; color: #fff; }
+        .btn-close:hover { background: #ff6666; }
+    </style>
+</head>
+<body>
+    <div class="title">WLT🔻🔻Wallpaper Engine</div>
+    <button class="btn-start" id="start-btn">🚀 启动</button>
+    <button class="btn-close" id="close-btn">❌ 关闭</button>
+    <script src="popup.js"></script>
+</body>
+</html>
